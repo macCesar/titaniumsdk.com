@@ -1,5 +1,29 @@
 [
   {
+    "name": "14.1.0.v20261212175914",
+    "version": "14.1.0",
+    "date": "2026-12-12T18:05:13Z",
+    "expires": "2027-03-12T17:51:50.000Z",
+    "url": "https://github.com/tidev/titanium-sdk/actions/runs/49006361790",
+    "assets": [
+      {
+        "os": "osx",
+        "size": 139504757,
+        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/49006361790/mobilesdk-14.1.0.v20261212175914-osx.zip"
+      },
+      {
+        "os": "linux",
+        "size": 100730237,
+        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/49006361790/mobilesdk-14.1.0.v20261212175914-linux.zip"
+      },
+      {
+        "os": "win32",
+        "size": 100737215,
+        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/49006361790/mobilesdk-14.1.0.v20261212175914-win32.zip"
+      }
+    ]
+  },
+  {
     "name": "14.1.0.v20261212172112",
     "version": "14.1.0",
     "date": "2026-12-12T17:26:48Z",
