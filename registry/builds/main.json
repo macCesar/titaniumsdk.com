@@ -1,5 +1,29 @@
 [
   {
+    "name": "14.1.0.v20261212172112",
+    "version": "14.1.0",
+    "date": "2026-12-12T17:26:48Z",
+    "expires": "2027-03-12T17:13:32.000Z",
+    "url": "https://github.com/tidev/titanium-sdk/actions/runs/49002388181",
+    "assets": [
+      {
+        "os": "win32",
+        "size": 100733942,
+        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/49002388181/mobilesdk-14.1.0.v20261212172112-win32.zip"
+      },
+      {
+        "os": "linux",
+        "size": 100721912,
+        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/49002388181/mobilesdk-14.1.0.v20261212172112-linux.zip"
+      },
+      {
+        "os": "osx",
+        "size": 139496522,
+        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/49002388181/mobilesdk-14.1.0.v20261212172112-osx.zip"
+      }
+    ]
+  },
+  {
     "name": "14.1.0.v20261203005550",
     "version": "14.1.0",
     "date": "2026-12-03T01:01:55Z",
@@ -2636,126 +2660,6 @@
         "os": "win32",
         "size": 101660262,
         "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/35445497670/mobilesdk-14.0.0.v20260919132958-win32.zip"
-      }
-    ]
-  },
-  {
-    "name": "14.0.0.v20260909220904",
-    "version": "14.0.0",
-    "date": "2026-09-09T22:14:14Z",
-    "expires": "2026-12-08T22:02:19.000Z",
-    "url": "https://github.com/tidev/titanium-sdk/actions/runs/34410128254",
-    "assets": [
-      {
-        "os": "linux",
-        "size": 101658957,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/34410128254/mobilesdk-14.0.0.v20260909220904-linux.zip"
-      },
-      {
-        "os": "win32",
-        "size": 101660122,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/34410128254/mobilesdk-14.0.0.v20260909220904-win32.zip"
-      },
-      {
-        "os": "osx",
-        "size": 176519359,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/34410128254/mobilesdk-14.0.0.v20260909220904-osx.zip"
-      }
-    ]
-  },
-  {
-    "name": "14.0.0.v20260909191622",
-    "version": "14.0.0",
-    "date": "2026-09-09T19:22:53Z",
-    "expires": "2026-12-08T19:07:26.000Z",
-    "url": "https://github.com/tidev/titanium-sdk/actions/runs/34393168829",
-    "assets": [
-      {
-        "os": "linux",
-        "size": 101670932,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/34393168829/mobilesdk-14.0.0.v20260909191622-linux.zip"
-      },
-      {
-        "os": "win32",
-        "size": 101669223,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/34393168829/mobilesdk-14.0.0.v20260909191622-win32.zip"
-      },
-      {
-        "os": "osx",
-        "size": 176523937,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/34393168829/mobilesdk-14.0.0.v20260909191622-osx.zip"
-      }
-    ]
-  },
-  {
-    "name": "14.0.0.v20260905205828",
-    "version": "14.0.0",
-    "date": "2026-09-05T21:03:50Z",
-    "expires": "2026-12-04T20:48:51.000Z",
-    "url": "https://github.com/tidev/titanium-sdk/actions/runs/33991214613",
-    "assets": [
-      {
-        "os": "linux",
-        "size": 101661367,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33991214613/mobilesdk-14.0.0.v20260905205828-linux.zip"
-      },
-      {
-        "os": "win32",
-        "size": 101664371,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33991214613/mobilesdk-14.0.0.v20260905205828-win32.zip"
-      },
-      {
-        "os": "osx",
-        "size": 176522156,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33991214613/mobilesdk-14.0.0.v20260905205828-osx.zip"
-      }
-    ]
-  },
-  {
-    "name": "14.0.0.v20260905174551",
-    "version": "14.0.0",
-    "date": "2026-09-05T17:50:54Z",
-    "expires": "2026-12-04T17:36:41.000Z",
-    "url": "https://github.com/tidev/titanium-sdk/actions/runs/33981499080",
-    "assets": [
-      {
-        "os": "linux",
-        "size": 101665444,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33981499080/mobilesdk-14.0.0.v20260905174551-linux.zip"
-      },
-      {
-        "os": "win32",
-        "size": 101665879,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33981499080/mobilesdk-14.0.0.v20260905174551-win32.zip"
-      },
-      {
-        "os": "osx",
-        "size": 176524207,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33981499080/mobilesdk-14.0.0.v20260905174551-osx.zip"
-      }
-    ]
-  },
-  {
-    "name": "14.0.0.v20260904164746",
-    "version": "14.0.0",
-    "date": "2026-09-04T16:53:28Z",
-    "expires": "2026-12-03T16:38:58.000Z",
-    "url": "https://github.com/tidev/titanium-sdk/actions/runs/33896316303",
-    "assets": [
-      {
-        "os": "linux",
-        "size": 101651061,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33896316303/mobilesdk-14.0.0.v20260904164746-linux.zip"
-      },
-      {
-        "os": "win32",
-        "size": 101668520,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33896316303/mobilesdk-14.0.0.v20260904164746-win32.zip"
-      },
-      {
-        "os": "osx",
-        "size": 176518229,
-        "url": "https://nightly.link/tidev/titanium-sdk/actions/runs/33896316303/mobilesdk-14.0.0.v20260904164746-osx.zip"
       }
     ]
   }
